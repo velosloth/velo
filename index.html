@@ -1,678 +1,787 @@
-<!DOCTYPE HTML>
-<!--
-	Velosloth by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Mastering Your Mobile Workforce | Velosloth</title>
-		<meta charset="utf-8" />
-		<meta http-equiv='content-language' content='en-ca'>
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="shortcut icon" type="image/x-icon" href="./images/bolt.png" />
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JTFMMKP9WV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-JTFMMKP9WV');
-</script>
-
-<!-- SEO TIME -->
- <head>
-  <!-- Basic SEO -->
-   <meta name="google-adsense-account" content="ca-pub-4761320875831241">
-   <meta name="msvalidate.01" content="17E03131BA7075E51DD27029DE589AD4" />
-  <meta name="description" content="Unlock your potential with self-improvement tips, mindset growth strategies, and personal development guides. ">
-  <meta name="keywords" content="self improvement, personal growth, mindset, productivity, habits, motivation, success, personal development, achieve goals, overcome procrastination">
-
-  <!-- Canonical URL -->
-  <link rel="canonical" href="https://velosloth.ca/">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:title" content="Self Improvement & Personal Growth | Velosloth">
-  <meta property="og:description" content="Discover self-improvement strategies, personal growth guides, and mindset tips to achieve your goals.">
-  <meta property="og:url" content="https://velosloth.ca/">
-  <meta property="og:site_name" content="Velosloth">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://velosloth.ca/images/logo.png">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Self Improvement & Personal Growth | Velosloth">
-  <meta name="twitter:description" content="Tips, guides, and strategies for self improvement and mindset growth.">
-  <meta name="twitter:image" content="https://velosloth.ca/images/logo.png">
-
-  <!-- Schema Markup (Organization + Website) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Velosloth",
-    "url": "https://velosloth.ca",
-    "logo": "https://velosloth.ca/images/logo.png",
-    "sameAs": [
-      "https://www.facebook.com/velosloth",
-      "https://www.instagram.com/velosloth.ca",
-      "https://www.twitter.com/velosloth"
-    ]
-  }
-  </script>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4761320875831241"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4761320875831241"
      crossorigin="anonymous"></script>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>IT Blog — Help Desk, Azure, Intune, Windows Server, Virtualization &amp; Networking</title>
+	<meta name="description" content="A personal IT blog covering help desk basics, Azure, Intune, Windows Server, virtualization and networking. Practical notes from real-world IT work.">
+	<!-- TODO: old Energy Flow favicon removed. Add a new one when the brand is chosen. -->
+	<!-- <link rel="shortcut icon" type="image/x-icon" href="images/new-icon.png" /> -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+	<style>
+		/* ── TOKENS ─────────────────────────────────────────── */
+		:root {
+			--bg:       #0c0b09;
+			--bg2:      #141210;
+			--bg3:      #1c1a17;
+			--border:   #272420;
+			--text:     #e4dfd6;
+			--muted:    #7a7268;
+			--muted2:   #524d45;
+			--accent:   #c8a96e;
+			--accent2:  #e8c98e;
+			--gold-pale:#2a2218;
+			--white:    #f5f1ea;
+			--serif:    'Playfair Display', Georgia, serif;
+			--sans:     'DM Sans', system-ui, sans-serif;
+			--max:      1100px;
+		}
 
-  <!-- Mobile Friendly -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		/* ── RESET ──────────────────────────────────────────── */
+		*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+		html { scroll-behavior: smooth; }
+		body {
+			background: var(--bg);
+			color: var(--text);
+			font-family: var(--sans);
+			font-size: 16px;
+			line-height: 1.7;
+			-webkit-font-smoothing: antialiased;
+		}
+		a { color: inherit; text-decoration: none; }
+		img { display: block; max-width: 100%; }
 
-  <!-- Favicon -->
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+		/* ── NAV ────────────────────────────────────────────── */
+		header {
+			position: sticky; top: 0; z-index: 100;
+			background: rgba(12,11,9,.94);
+			backdrop-filter: blur(14px);
+			border-bottom: 1px solid var(--border);
+		}
+		.nav-inner {
+			max-width: var(--max); margin: 0 auto;
+			padding: 0 2rem; height: 62px;
+			display: flex; align-items: center; justify-content: space-between;
+		}
+		.logo {
+			font-family: var(--serif); font-size: 1.35rem;
+			font-weight: 900; color: var(--accent); letter-spacing: -.02em;
+		}
+		.logo span { color: var(--white); }
+		nav { display: flex; gap: 2rem; align-items: center; }
+		nav a {
+			font-size: .8rem; font-weight: 500; letter-spacing: .09em;
+			text-transform: uppercase; color: var(--muted); transition: color .2s;
+		}
+		nav a:hover { color: var(--accent); }
+		.nav-pill {
+			border: 1px solid rgba(200,169,110,.45) !important;
+			color: var(--accent) !important; padding: .32rem .95rem !important;
+			border-radius: 2px; transition: all .2s !important;
+		}
+		.nav-pill:hover { background: var(--accent) !important; color: var(--bg) !important; }
+		.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+		.hamburger span { display: block; width: 21px; height: 1.5px; background: var(--text); }
+		nav.open {
+			display: flex; flex-direction: column; position: absolute;
+			top: 62px; left: 0; right: 0;
+			background: var(--bg2); border-bottom: 1px solid var(--border);
+			padding: 1.5rem 2rem; gap: 1.25rem; z-index: 99;
+		}
+
+		/* ── HERO ───────────────────────────────────────────── */
+		.hero {
+			min-height: 92vh;
+			display: flex; flex-direction: column;
+			align-items: center; justify-content: center;
+			text-align: center;
+			padding: 5rem 2rem 4rem;
+			position: relative; overflow: hidden;
+		}
+		/* Subtle grain texture overlay */
+		.hero::before {
+			content: '';
+			position: absolute; inset: 0;
+			background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+			pointer-events: none; opacity: .4;
+		}
+		/* Radial gold glow behind heading */
+		.hero::after {
+			content: '';
+			position: absolute; top: 20%; left: 50%;
+			transform: translateX(-50%);
+			width: 600px; height: 400px;
+			background: radial-gradient(ellipse at center, rgba(200,169,110,.07) 0%, transparent 70%);
+			pointer-events: none;
+		}
+		.hero-eyebrow {
+			font-size: .72rem; font-weight: 500; letter-spacing: .2em;
+			text-transform: uppercase; color: var(--accent);
+			margin-bottom: 1.75rem;
+			display: flex; align-items: center; gap: .75rem;
+			animation: fadeUp .7s ease both;
+		}
+		.hero-eyebrow::before, .hero-eyebrow::after {
+			content: ''; display: block;
+			width: 30px; height: 1px; background: var(--accent); opacity: .5;
+		}
+		.hero-title {
+			font-family: var(--serif);
+			font-size: clamp(2.6rem, 7vw, 5.2rem);
+			font-weight: 900; line-height: 1.05;
+			letter-spacing: -.04em; color: var(--white);
+			max-width: 780px; margin: 0 auto 1.25rem;
+			animation: fadeUp .7s .1s ease both;
+		}
+		.hero-title em { font-style: italic; color: var(--accent); }
+		.hero-subtitle {
+			font-size: 1.1rem; font-weight: 300;
+			color: var(--muted); line-height: 1.75;
+			max-width: 520px; margin: 0 auto 2.75rem;
+			animation: fadeUp .7s .2s ease both;
+		}
+
+		/* ── HERO SUBSCRIBE FORM ────────────────────────────── */
+		.hero-form {
+			display: flex; gap: .5rem;
+			max-width: 440px; width: 100%; margin: 0 auto 1rem;
+			animation: fadeUp .7s .3s ease both;
+		}
+		.hero-input {
+			flex: 1;
+			background: var(--bg3); border: 1px solid var(--border);
+			border-radius: 2px; padding: .85rem 1.1rem;
+			font-family: var(--sans); font-size: .9rem;
+			color: var(--text); outline: none;
+			transition: border-color .2s;
+		}
+		.hero-input:focus { border-color: rgba(200,169,110,.5); }
+		.hero-input::placeholder { color: var(--muted2); }
+		.hero-btn {
+			background: var(--accent); color: var(--bg);
+			font-family: var(--sans); font-size: .8rem;
+			font-weight: 500; letter-spacing: .08em; text-transform: uppercase;
+			padding: .85rem 1.4rem; border: none; border-radius: 2px;
+			cursor: pointer; white-space: nowrap; transition: background .2s;
+		}
+		.hero-btn:hover { background: var(--accent2); }
+		/* Button-only subscribe (replaces the non-functional email boxes) */
+		a.hero-btn { display: inline-block; text-align: center; text-decoration: none; padding: .95rem 2.4rem; font-size: .85rem; min-width: 240px; }
+		.hero-form, .final-form { justify-content: center; }
+		.hero-note {
+			font-size: .72rem; color: var(--muted);
+			animation: fadeUp .7s .35s ease both;
+		}
+		.hero-count {
+			margin-top: 2.5rem;
+			font-size: .78rem; color: var(--muted);
+			display: flex; align-items: center; gap: .6rem;
+			justify-content: center;
+			animation: fadeUp .7s .4s ease both;
+		}
+		.hero-count::before {
+			content: '';
+			display: inline-block; width: 6px; height: 6px;
+			border-radius: 50%; background: var(--accent); opacity: .7;
+		}
+
+		/* ── SECTION DIVIDER ────────────────────────────────── */
+		.divider { border: none; border-top: 1px solid var(--border); }
+
+		/* ── WHAT YOU GET ───────────────────────────────────── */
+		.what {
+			max-width: var(--max); margin: 0 auto;
+			padding: 5rem 2rem;
+		}
+		.section-label {
+			font-size: .68rem; font-weight: 700; letter-spacing: .2em;
+			text-transform: uppercase; color: var(--accent);
+			margin-bottom: 1rem;
+		}
+		.section-title {
+			font-family: var(--serif);
+			font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+			font-weight: 700; line-height: 1.15; letter-spacing: -.03em;
+			color: var(--white); margin-bottom: .9rem;
+		}
+		.section-title em { font-style: italic; color: var(--accent); }
+		.section-body {
+			font-size: .97rem; color: var(--muted);
+			line-height: 1.85; max-width: 560px; margin-bottom: 3rem;
+		}
+		.pillars {
+			display: grid; grid-template-columns: repeat(3, 1fr);
+			gap: 1px; background: var(--border);
+		}
+		.pillar {
+			background: var(--bg2); padding: 2rem 1.75rem;
+			position: relative; overflow: hidden;
+			transition: background .2s;
+		}
+		.pillar:hover { background: var(--bg3); }
+		.pillar::before {
+			content: '';
+			position: absolute; top: 0; left: 0; right: 0;
+			height: 2px; background: var(--accent);
+			transform: scaleX(0); transform-origin: left;
+			transition: transform .3s;
+		}
+		.pillar:hover::before { transform: scaleX(1); }
+		.pillar-num {
+			font-family: var(--serif); font-size: 2.2rem; font-weight: 900;
+			color: var(--accent); opacity: .2; line-height: 1;
+			margin-bottom: .75rem;
+		}
+		.pillar h3 {
+			font-family: var(--serif); font-size: 1.05rem; font-weight: 700;
+			color: var(--white); margin-bottom: .5rem; letter-spacing: -.01em;
+		}
+		.pillar p {
+			font-size: .85rem; color: var(--muted); line-height: 1.7;
+		}
+
+		/* ── RECENT ISSUES ──────────────────────────────────── */
+		.issues-section {
+			padding: 5rem 2rem;
+			background: var(--bg2);
+			border-top: 1px solid var(--border);
+			border-bottom: 1px solid var(--border);
+		}
+		.issues-inner { max-width: var(--max); margin: 0 auto; }
+		.issues-header {
+			display: flex; align-items: flex-end;
+			justify-content: space-between; margin-bottom: 2.5rem;
+			gap: 1rem; flex-wrap: wrap;
+		}
+		.view-all {
+			font-size: .75rem; font-weight: 500; letter-spacing: .1em;
+			text-transform: uppercase; color: var(--accent);
+			transition: opacity .2s;
+		}
+		.view-all:hover { opacity: .7; }
+		.issues-grid {
+			display: flex; flex-direction: column; gap: 1px;
+			background: var(--border);
+		}
+		.issue-card {
+			background: var(--bg2); display: grid;
+			grid-template-columns: 3rem 1fr auto;
+			gap: 0 1.5rem; align-items: start;
+			padding: 1.75rem 1.5rem;
+			transition: background .2s; cursor: pointer;
+			text-decoration: none; color: inherit;
+		}
+		.issue-card:hover { background: var(--bg3); }
+		.issue-card:hover .issue-arrow { color: var(--accent); }
+		.issue-num {
+			font-family: var(--serif); font-size: 1.1rem; font-weight: 700;
+			color: var(--accent); opacity: .4; padding-top: .15rem;
+			line-height: 1;
+		}
+		.issue-body { min-width: 0; }
+		.issue-meta {
+			display: flex; align-items: center; gap: .6rem;
+			margin-bottom: .4rem; flex-wrap: wrap;
+		}
+		.issue-tag {
+			font-size: .62rem; font-weight: 700; letter-spacing: .12em;
+			text-transform: uppercase; color: var(--accent);
+		}
+		.issue-date { font-size: .72rem; color: var(--muted); }
+		.issue-title {
+			font-family: var(--serif); font-size: 1.1rem; font-weight: 700;
+			color: var(--white); line-height: 1.3; margin-bottom: .4rem;
+			letter-spacing: -.01em;
+		}
+		.issue-excerpt {
+			font-size: .84rem; color: var(--muted); line-height: 1.65;
+		}
+		.issue-arrow {
+			font-size: .75rem; color: var(--muted2);
+			transition: color .2s; white-space: nowrap; padding-top: .2rem;
+			flex-shrink: 0;
+		}
+
+		/* ── FREE GUIDE CTA ─────────────────────────────────── */
+		.guide-section {
+			padding: 5rem 2rem;
+		}
+		.guide-inner {
+			max-width: var(--max); margin: 0 auto;
+			display: grid; grid-template-columns: 1fr 1fr;
+			gap: 4rem; align-items: center;
+		}
+		.guide-label {
+			font-size: .68rem; font-weight: 700; letter-spacing: .2em;
+			text-transform: uppercase; color: var(--accent); margin-bottom: 1rem;
+		}
+		.guide-title {
+			font-family: var(--serif);
+			font-size: clamp(1.5rem, 3vw, 2.2rem);
+			font-weight: 700; line-height: 1.2; letter-spacing: -.03em;
+			color: var(--white); margin-bottom: .8rem;
+		}
+		.guide-title em { font-style: italic; color: var(--accent); }
+		.guide-body {
+			font-size: .95rem; color: var(--muted);
+			line-height: 1.8; margin-bottom: 1.75rem;
+		}
+		.guide-list {
+			list-style: none; display: flex; flex-direction: column;
+			gap: .6rem; margin-bottom: 1.75rem;
+		}
+		.guide-list li {
+			font-size: .88rem; color: var(--text);
+			padding-left: 1.25rem; position: relative; line-height: 1.6;
+		}
+		.guide-list li::before {
+			content: '→'; position: absolute; left: 0;
+			color: var(--accent); font-size: .8rem;
+		}
+		.guide-btn {
+			display: inline-flex; align-items: center; gap: .5rem;
+			background: var(--accent); color: var(--bg);
+			font-family: var(--sans); font-size: .8rem;
+			font-weight: 500; letter-spacing: .08em; text-transform: uppercase;
+			padding: .85rem 1.6rem; border-radius: 2px;
+			transition: background .2s; border: none; cursor: pointer;
+		}
+		.guide-btn:hover { background: var(--accent2); }
+		.guide-note {
+			display: block; font-size: .7rem;
+			color: var(--muted); margin-top: .6rem;
+		}
+		.guide-visual {
+			background: var(--bg2); border: 1px solid var(--border);
+			padding: 2.5rem; position: relative;
+		}
+		.guide-visual::before {
+			content: '';
+			position: absolute; top: 0; left: 0; right: 0;
+			height: 3px; background: linear-gradient(90deg, var(--accent), transparent);
+		}
+		.guide-doc-header {
+			display: flex; align-items: center; gap: .75rem;
+			margin-bottom: 1.5rem; padding-bottom: 1rem;
+			border-bottom: 1px solid var(--border);
+		}
+		.guide-doc-icon {
+			width: 36px; height: 36px; background: rgba(200,169,110,.1);
+			border: 1px solid rgba(200,169,110,.25); border-radius: 2px;
+			display: flex; align-items: center; justify-content: center;
+			font-size: 1rem; flex-shrink: 0;
+		}
+		.guide-doc-meta strong {
+			display: block; font-size: .85rem; font-weight: 500;
+			color: var(--white); line-height: 1.3;
+		}
+		.guide-doc-meta span {
+			font-size: .72rem; color: var(--muted);
+		}
+		.guide-preview-items {
+			display: flex; flex-direction: column; gap: .75rem;
+		}
+		.guide-preview-item {
+			display: flex; align-items: flex-start; gap: .75rem;
+		}
+		.gpi-num {
+			font-family: var(--serif); font-size: .9rem; font-weight: 700;
+			color: var(--accent); opacity: .5; width: 1.25rem;
+			flex-shrink: 0; padding-top: .1rem;
+		}
+		.gpi-text { font-size: .82rem; color: var(--muted); line-height: 1.55; }
+		.guide-preview-blur {
+			margin-top: 1rem; padding-top: 1rem;
+			border-top: 1px solid var(--border);
+			filter: blur(3px); user-select: none; pointer-events: none;
+			opacity: .4;
+		}
+
+		/* ── TESTIMONIAL ────────────────────────────────────── */
+		.testimonial-section {
+			padding: 5rem 2rem;
+			background: var(--bg2);
+			border-top: 1px solid var(--border);
+			border-bottom: 1px solid var(--border);
+		}
+		.testimonial-inner {
+			max-width: 640px; margin: 0 auto; text-align: center;
+		}
+		.testi-mark {
+			font-family: var(--serif); font-size: 4rem; font-weight: 900;
+			color: var(--accent); opacity: .25; line-height: .5;
+			margin-bottom: 1.5rem;
+		}
+		.testi-quote {
+			font-family: var(--serif); font-style: italic;
+			font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+			line-height: 1.55; color: var(--white);
+			margin-bottom: 1.5rem; letter-spacing: -.01em;
+		}
+		.testi-attr {
+			font-size: .78rem; color: var(--muted); letter-spacing: .05em;
+		}
+		.testi-attr strong { color: var(--accent); font-weight: 500; }
+
+		/* ── FINAL CTA ──────────────────────────────────────── */
+		.final-cta {
+			padding: 6rem 2rem;
+			text-align: center;
+			position: relative; overflow: hidden;
+		}
+		.final-cta::before {
+			content: '';
+			position: absolute; top: 0; left: 50%;
+			transform: translateX(-50%);
+			width: 700px; height: 300px;
+			background: radial-gradient(ellipse at center, rgba(200,169,110,.06) 0%, transparent 70%);
+			pointer-events: none;
+		}
+		.final-cta-inner { max-width: 560px; margin: 0 auto; position: relative; }
+		.final-cta .section-label { justify-content: center; display: flex; }
+		.final-title {
+			font-family: var(--serif);
+			font-size: clamp(1.8rem, 4vw, 3rem);
+			font-weight: 900; line-height: 1.1; letter-spacing: -.04em;
+			color: var(--white); margin-bottom: .9rem;
+		}
+		.final-title em { font-style: italic; color: var(--accent); }
+		.final-body {
+			font-size: .97rem; color: var(--muted);
+			line-height: 1.8; margin-bottom: 2rem;
+		}
+		.final-form {
+			display: flex; gap: .5rem;
+			max-width: 420px; margin: 0 auto 1rem;
+		}
+		.final-note { font-size: .72rem; color: var(--muted); }
+
+		/* ── FOOTER ─────────────────────────────────────────── */
+		footer {
+			border-top: 1px solid var(--border);
+			padding: 3rem 2rem 2rem;
+		}
+		.foot-inner { max-width: var(--max); margin: 0 auto; }
+		.foot-top {
+			display: grid; grid-template-columns: 2fr 1fr 1fr;
+			gap: 3rem; padding-bottom: 2.5rem;
+			border-bottom: 1px solid var(--border); margin-bottom: 2rem;
+		}
+		.foot-brand .logo { font-size: 1.15rem; margin-bottom: .75rem; }
+		.foot-tag { font-size: .82rem; color: var(--muted); line-height: 1.7; margin-bottom: 1.25rem; }
+		.foot-social { display: flex; gap: .6rem; }
+		.soc-link {
+			display: flex; align-items: center; justify-content: center;
+			width: 34px; height: 34px; border: 1px solid var(--border);
+			border-radius: 2px; color: var(--muted);
+			font-size: .72rem; font-weight: 700;
+			transition: all .2s;
+		}
+		.soc-link:hover { border-color: var(--accent); color: var(--accent); }
+		.foot-col h4 {
+			font-size: .68rem; font-weight: 700; letter-spacing: .14em;
+			text-transform: uppercase; color: var(--white); margin-bottom: 1rem;
+		}
+		.foot-col ul { list-style: none; display: flex; flex-direction: column; gap: .55rem; }
+		.foot-col ul a { font-size: .82rem; color: var(--muted); transition: color .2s; }
+		.foot-col ul a:hover { color: var(--accent); }
+		.foot-bottom {
+			display: flex; align-items: center;
+			justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+		}
+		.foot-copy { font-size: .75rem; color: var(--muted); }
+		.foot-links { display: flex; gap: 1.5rem; }
+		.foot-links a { font-size: .75rem; color: var(--muted); transition: color .2s; }
+		.foot-links a:hover { color: var(--accent); }
+		.mh-banner {
+			background: rgba(200,169,110,.05); border: 1px solid rgba(200,169,110,.12);
+			border-radius: 2px; padding: .7rem 1.1rem; margin-top: 1.5rem;
+			font-size: .78rem; color: var(--muted);
+			display: flex; align-items: center; gap: .7rem;
+		}
+		.mh-banner strong { color: var(--accent); }
+
+		/* ── ANIMATIONS ─────────────────────────────────────── */
+		@keyframes fadeUp {
+			from { opacity: 0; transform: translateY(18px); }
+			to   { opacity: 1; transform: translateY(0); }
+		}
+
+		/* ── RESPONSIVE ─────────────────────────────────────── */
+		@media (max-width: 900px) {
+			.pillars { grid-template-columns: 1fr; }
+			.guide-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+			.guide-visual { order: -1; }
+			.foot-top { grid-template-columns: 1fr 1fr; }
+		}
+		@media (max-width: 640px) {
+			nav { display: none; }
+			.hamburger { display: flex; }
+			.hero-form, .final-form { flex-direction: column; }
+			.hero-btn { width: 100%; text-align: center; }
+			.issue-card { grid-template-columns: 2rem 1fr; }
+			.issue-arrow { display: none; }
+			.foot-top { grid-template-columns: 1fr; gap: 2rem; }
+		}
+		/* ── ANCHOR GUIDE ──────────────────────────────────────────── */
+		.anchor-section {
+			padding: 5rem 2rem;
+			background: var(--bg2);
+			border-top: 1px solid var(--border);
+			border-bottom: 1px solid var(--border);
+		}
+		.anchor-inner { max-width: var(--max); margin: 0 auto; }
+		.anchor-card {
+			display: grid; grid-template-columns: 1fr 1fr;
+			gap: 4rem; align-items: center;
+			background: var(--bg); border: 1px solid var(--border);
+			padding: 2.5rem 3rem; position: relative; overflow: hidden;
+			text-decoration: none; color: inherit;
+			transition: border-color .2s;
+		}
+		.anchor-card:hover { border-color: rgba(200,169,110,.4); }
+		.anchor-card::before {
+			content: ''; position: absolute;
+			top: 0; left: 0; right: 0; height: 3px;
+			background: linear-gradient(90deg, var(--accent), transparent);
+		}
+		.anchor-eyebrow {
+			font-size: .65rem; font-weight: 700; letter-spacing: .2em;
+			text-transform: uppercase; color: var(--accent); margin-bottom: .75rem;
+		}
+		.anchor-title {
+			font-family: var(--serif); font-size: clamp(1.4rem, 2.5vw, 2rem);
+			font-weight: 700; color: var(--white); line-height: 1.2;
+			letter-spacing: -.02em; margin-bottom: .75rem;
+		}
+		.anchor-title em { font-style: italic; color: var(--accent); }
+		.anchor-desc {
+			font-size: .9rem; color: var(--muted); line-height: 1.75;
+			margin-bottom: 1.5rem;
+		}
+		.anchor-meta {
+			display: flex; gap: 1rem; align-items: center; margin-bottom: 1.25rem;
+		}
+		.anchor-tag {
+			font-size: .62rem; font-weight: 700; letter-spacing: .12em;
+			text-transform: uppercase; color: var(--accent);
+			background: rgba(200,169,110,.08); border: 1px solid rgba(200,169,110,.18);
+			padding: .22rem .65rem; border-radius: 2px;
+		}
+		.anchor-read {
+			font-size: .76rem; color: var(--muted);
+		}
+		.anchor-cta {
+			display: inline-flex; align-items: center; gap: .5rem;
+			font-size: .78rem; font-weight: 500; letter-spacing: .08em;
+			text-transform: uppercase; color: var(--accent);
+			border-bottom: 1px solid rgba(200,169,110,.3);
+			transition: border-color .2s;
+		}
+		.anchor-card:hover .anchor-cta { border-color: var(--accent); }
+		.anchor-contents {
+			display: flex; flex-direction: column; gap: .65rem;
+		}
+		.anchor-contents-label {
+			font-size: .62rem; font-weight: 700; letter-spacing: .18em;
+			text-transform: uppercase; color: var(--accent); margin-bottom: .25rem;
+		}
+		.anchor-item {
+			display: flex; align-items: baseline; gap: .65rem;
+			font-size: .84rem; color: var(--text); opacity: .82; line-height: 1.5;
+		}
+		.anchor-item::before {
+			content: '→'; color: var(--accent); font-size: .72rem; flex-shrink: 0;
+		}
+		@media(max-width:900px){
+			.anchor-card { grid-template-columns: 1fr; gap: 2rem; padding: 2rem; }
+		}
+	</style>
 </head>
+<body>
 
+<!-- ── HEADER ──────────────────────────────────────────────────── -->
+<header>
+	<div class="nav-inner">
+		<!-- PLACEHOLDER NAME: change "IT" and "Blog" when the real name is chosen -->
+		<a href="./" class="logo">IT<span>Blog</span></a>
+		<nav id="main-nav">
+			<a href="blog.html">Articles</a>
+			<a href="about.html">About</a>
+			<a href="contact.html">Contact</a>
+		</nav>
+		<div class="hamburger" onclick="document.getElementById('main-nav').classList.toggle('open')">
+			<span></span><span></span><span></span>
+		</div>
+	</div>
+</header>
 
-	</head>
-	<body class="is-preload">
+<!-- ── HERO ────────────────────────────────────────────────────── -->
+<section class="hero">
+	<div class="hero-eyebrow">A Personal IT Blog</div>
+	<h1 class="hero-title">
+		IT knowledge,<br><em>explained plainly</em>
+	</h1>
+	<p class="hero-subtitle">
+		Practical notes on help desk, Azure, Intune, Windows Server, virtualization and networking. Written to share what I know, and to save you some searching.
+	</p>
+	<div class="hero-form">
+		<a class="hero-btn" href="blog.html">Browse Articles →</a>
+	</div>
+</section>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<hr class="divider">
 
-				<!-- Header -->
-						<header id="header">
-						<h1><a href="index.html">Velosloth</a></h1>
-						<nav class="links">
-						<ul>
-								<!-- <li><a href="blog.html">Blog</a></li> -->
-								<li><a href="books.html">Best Practice</a></li>
-							<!--<li><a href="brands.html">Brands</a></li>-->	
-								<li><a href="mantras.html">Enrollment</a></li>
-                                <li><a href="scripts.html">Scripts</a></li>
-								<li><a href="blog.html">Blog</a></li>
-							</ul>
-						</nav>
-						<nav class="main">
-							<ul>
-								<!-- <li class="search">
-									<a class="fa-search" href="#search">Search</a>
-									<form id="search" method="get" action="#">
-										<input type="text" name="query" placeholder="Search" />
-									</form> -->
-								</li>
-							<!--	<li class="menu">
-									<a class="fa-bars" href="#menu">Menu</a>
-								</li> -->
-							</ul>
-						</nav>
-					</header>
+<!-- ── TOPICS ──────────────────────────────────────────────────── -->
+<section class="what">
+	<div class="section-label">Topics</div>
+	<h2 class="section-title">From the basics<br><em>to the cloud.</em></h2>
+	<p class="section-body">
+		Foundations first, then the tools used in real environments. Each topic will grow into a set of articles over time.
+	</p>
+	<div class="pillars">
+		<div class="pillar">
+			<div class="pillar-num">01</div>
+			<h3>Help Desk &amp; Troubleshooting</h3>
+			<p>The fundamentals: how to diagnose problems methodically, handle common user issues, and communicate clearly while doing it.</p>
+		</div>
+		<div class="pillar">
+			<div class="pillar-num">02</div>
+			<h3>Azure &amp; Cloud</h3>
+			<p>Getting started with Microsoft Azure: core concepts, identity, virtual machines and the services that come up most often.</p>
+		</div>
+		<div class="pillar">
+			<div class="pillar-num">03</div>
+			<h3>Intune &amp; Endpoint Management</h3>
+			<p>Enrolling, configuring and securing devices with Microsoft Intune, and what to check when something doesn't apply.</p>
+		</div>
+		<div class="pillar">
+			<div class="pillar-num">04</div>
+			<h3>Windows Server</h3>
+			<p>Core server roles and administration: Active Directory, DNS, DHCP, Group Policy and day-to-day management.</p>
+		</div>
+		<div class="pillar">
+			<div class="pillar-num">05</div>
+			<h3>Virtualization</h3>
+			<p>How virtual machines and hypervisors work, how to build a home lab, and how to run test environments safely.</p>
+		</div>
+		<div class="pillar">
+			<div class="pillar-num">06</div>
+			<h3>Networking</h3>
+			<p>IP addressing, DNS, DHCP, VLANs, firewalls and the troubleshooting steps that find network problems faster.</p>
+		</div>
+	</div>
+</section>
 
-				<!-- Menu -->
-					<section id="menu">
-
-						<!-- Search -->
-							<section>
-								<form class="search" method="get" action="#">
-									<input type="text" name="query" placeholder="Search" />
-								</form>
-							</section>
-
-						<!-- Links -->
-							<section>
-								<ul class="links">
-									<li>
-										<a href="#">
-											<h3>Lorem ipsum</h3>
-											<p>Feugiat tempus veroeros dolor</p>
-										</a>
-									</li>
-									<li>
-										<a href="#">
-											<h3>Dolor sit amet</h3>
-											<p>Sed vitae justo condimentum</p>
-										</a>
-									</li>
-									<li>
-										<a href="#">
-											<h3>Feugiat veroeros</h3>
-											<p>Phasellus sed ultricies mi congue</p>
-										</a>
-									</li>
-									<li>
-										<a href="#">
-											<h3>Etiam sed consequat</h3>
-											<p>Porta lectus amet ultricies</p>
-										</a>
-									</li>
-								</ul>
-							</section>
-
-						<!-- Actions -->
-							<section>
-								<ul class="actions stacked">
-									<li><a href="#" class="button large fit">Log In</a></li>
-								</ul>
-							</section>
-
-					</section>
-
-				<!-- Main -->
-					<div id="main">
-
-						
-						<!-- Post -->
-							<article class="post">
-								<header>
-									<div class="title">
-										<h2><a href="books.html"><b style="color: darkblue;">Microsoft Intune</b>: Active Directory Alternative</a></h2>
-										<p>If you're already utilizing Active Directory in your environment, why bother with Intune?</p>
-									</div>
-								<!-- <div class="meta">
-									<a href="#" class="author"><span class="name"></span>
-									<time class="published" datetime="2015-11-01">August 8, 2025</time>
-									</div> -->
-								</header>
-								<!-- <a href="single.html" class="image featured"><img src="images/pic02.jpg" alt="" /></a> -->
-								
-								<footer>
-									<ul class="actions">
-										<li><a href="blog.html" class="button large">Continue Reading</a></li>
-									</ul>
-									<!-- <ul class="stats">
-										<li><a href="#">General</a></li>
-										<li><a href="#" class="icon solid fa-heart">28</a></li>
-										<li><a href="#" class="icon solid fa-comment">128</a></li>
-									</ul> -->
-								</footer>
-							</article>
-						<!-- Post -->
-
-						<!--
-							<article class="post">
-								<header>
-									<div class="title">
-										<h2><a href="books.html#cyber"><b style="color:darkblue">Self Image</b>: Psycho-Cybernetics</a></h2>
-										<p>Your self-image — the mental picture you hold of yourself — sets the boundaries for what you believe you can do, have, or become.</p>
-									</div>
-								
-
-								</header>
-								 <a href="single.html" class="image featured"><img src="images/pic01.jpg" alt="" /></a>
-								<p></p>
-								<footer>
-									<ul class="actions">
-										<li><a href="books.html#cyber" class="button large">Continue Reading</a></li>
-									</ul>
-								-->
-									<!-- <ul class="stats">
-										<li><a href="#">General</a></li>
-										<li><a href="#" class="icon solid fa-heart">28</a></li>
-										<li><a href="#" class="icon solid fa-comment">128</a></li>
-									</ul> -->
-								</footer>
-							</article>
-
-				
-						<!-- Post -->
-						<!--
-							<article class="post">
-								<header>
-									<div class="title">
-										<h2><a href="#">Elements</a></h2>
-										<p>Lorem ipsum dolor amet nullam consequat etiam feugiat</p>
-									</div>
-									<div class="meta">
-										<time class="published" datetime="2015-10-18">October 18, 2015</time>
-										<a href="#" class="author"><span class="name">Jane Doe</span><img src="images/avatar.jpg" alt="" /></a>
-									</div>
-								</header>
-
-								<section>
-									<h3>Text</h3>
-									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-									<hr />
-									<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-									<hr />
-									<h2>Heading Level 2</h2>
-									<h3>Heading Level 3</h3>
-									<h4>Heading Level 4</h4>
-									<hr />
-									<h4>Blockquote</h4>
-									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-									<h4>Preformatted</h4>
-									<pre><code>i = 0;
-
-while (!deck.isInOrder()) {
-  print 'Iteration ' + i;
-  deck.shuffle();
-  i++;
-}
-
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-								</section>
-							
-								<section>
-									
-									
-									<div class="row">
-										<div class="col-6 col-12-medium">
-											<h4>Unordered</h4>
-											<ul>
-												<li>Dolor pulvinar etiam.</li>
-												<li>Sagittis adipiscing.</li>
-												<li>Felis enim feugiat.</li>
-											</ul>
-											<h4>Alternate</h4>
-											<ul class="alt">
-												<li>Dolor pulvinar etiam.</li>
-												<li>Sagittis adipiscing.</li>
-												<li>Felis enim feugiat.</li>
-											</ul>
-										</div>
-										<div class="col-6 col-12-medium">
-										
-											
-											<ul class="icons">
-												 <li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-												<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-												<li><a href="https://www.instagram.com/velosloth.ca" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-											 <li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-											</ul>
-										</div>
-									</div>
-									<h3>Actions</h3>
-									<div class="row">
-										<div class="col-6 col-12-medium">
-											<ul class="actions">
-												<li><a href="#" class="button">Default</a></li>
-												<li><a href="#" class="button">Default</a></li>
-												<li><a href="#" class="button">Default</a></li>
-											</ul>
-											<ul class="actions small">
-												<li><a href="#" class="button small">Small</a></li>
-												<li><a href="#" class="button small">Small</a></li>
-												<li><a href="#" class="button small">Small</a></li>
-											</ul>
-											<ul class="actions stacked">
-												<li><a href="#" class="button">Default</a></li>
-												<li><a href="#" class="button">Default</a></li>
-												<li><a href="#" class="button">Default</a></li>
-											</ul>
-											<ul class="actions stacked">
-												<li><a href="#" class="button small">Small</a></li>
-												<li><a href="#" class="button small">Small</a></li>
-												<li><a href="#" class="button small">Small</a></li>
-											</ul>
-										</div>
-										<div class="col-6 col-12-medium">
-											<ul class="actions stacked">
-												<li><a href="#" class="button fit">Default</a></li>
-												<li><a href="#" class="button fit">Default</a></li>
-											</ul>
-											<ul class="actions stacked">
-												<li><a href="#" class="button small fit">Small</a></li>
-												<li><a href="#" class="button small fit">Small</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-
-								<section>
-									<h3>Table</h3>
-									<h4>Default</h4>
-									<div class="table-wrapper">
-										<table>
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-
-									<h4>Alternate</h4>
-									<div class="table-wrapper">
-										<table class="alt">
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-								</section>
-
-								<section>
-									<h3>Buttons</h3>
-									<ul class="actions">
-										<li><a href="#" class="button large">Large</a></li>
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions fit">
-										<li><a href="#" class="button fit">Fit</a></li>
-										<li><a href="#" class="button fit">Fit</a></li>
-										<li><a href="#" class="button fit">Fit</a></li>
-									</ul>
-									<ul class="actions fit small">
-										<li><a href="#" class="button fit small">Fit + Small</a></li>
-										<li><a href="#" class="button fit small">Fit + Small</a></li>
-										<li><a href="#" class="button fit small">Fit + Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-upload">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-save">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button disabled">Disabled</span></li>
-										<li><span class="button disabled icon solid fa-download">Disabled</span></li>
-									</ul>
-								</section>
-
-								<section>
-									<h3>Form</h3>
-									<form method="post" action="#">
-										<div class="row gtr-uniform">
-											<div class="col-6 col-12-xsmall">
-												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Name" />
-											</div>
-											<div class="col-6 col-12-xsmall">
-												<input type="email" name="demo-email" id="demo-email" value="" placeholder="Email" />
-											</div>
-											<div class="col-12">
-												<select name="demo-category" id="demo-category">
-													<option value="">- Category -</option>
-													<option value="1">Manufacturing</option>
-													<option value="1">Shipping</option>
-													<option value="1">Administration</option>
-													<option value="1">Human Resources</option>
-												</select>
-											</div>
-											<div class="col-4 col-12-small">
-												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-												<label for="demo-priority-low">Low</label>
-											</div>
-											<div class="col-4 col-12-small">
-												<input type="radio" id="demo-priority-normal" name="demo-priority">
-												<label for="demo-priority-normal">Normal</label>
-											</div>
-											<div class="col-4 col-12-small">
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">High</label>
-											</div>
-											<div class="col-6 col-12-small">
-												<input type="checkbox" id="demo-copy" name="demo-copy">
-												<label for="demo-copy">Email me a copy</label>
-											</div>
-											<div class="col-6 col-12-small">
-												<input type="checkbox" id="demo-human" name="demo-human" checked>
-												<label for="demo-human">Not a robot</label>
-											</div>
-											<div class="col-12">
-												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-											</div>
-											<div class="col-12">
-												<ul class="actions">
-													<li><input type="submit" value="Send Message" /></li>
-													<li><input type="reset" value="Reset" /></li>
-												</ul>
-											</div>
-										</div>
-									</form>
-								</section>
-
-								<section>
-									<h3>Image</h3>
-									<h4>Fit</h4>
-									<div class="box alt">
-										<div class="row gtr-uniform">
-											<div class="col-12"><span class="image fit"><img src="images/pic02.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic05.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic06.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic06.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic05.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic05.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic06.jpg" alt="" /></span></div>
-											<div class="col-4"><span class="image fit"><img src="images/pic04.jpg" alt="" /></span></div>
-										</div>
-									</div>
-									<h4>Left &amp; Right</h4>
-									<p><span class="image left"><img src="images/pic07.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-									<p><span class="image right"><img src="images/pic04.jpg" alt="" /></span>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.</p>
-								</section>
-
-							</article>
-						-->
-
-						<!-- Pagination 
-							<ul class="actions pagination">
-								<li><a href="" class="disabled button large previous">Previous Page</a></li>
-								<li><a href="#" class="button large next">Next Page</a></li>
-							</ul> -->
-
-					</div>
-
-				<!-- Sidebar -->
-					<section id="sidebar">
-
-						<!-- Intro -->
-							<section id="intro">
-								<img src="images/logo.png" alt="Logo" width="150"/></a>
-								<header>
-									<h2>Velosloth</h2>
-									<p>Mastering Your Mobile Workforce</p>
-								</header>
-							</section>
-
-						<!-- Mini Posts -->
-							<!--<section>
-								
-								<div class="mini-posts">
-
-									 Mini Post 
-										<article class="mini-post">
-											<header>
-												<h3><a href="single.html">Brand Spotlight: Celcius</a></h3>
-												<time class="published" datetime="2015-10-20">August 8, 2025</time>
-												<a href="#" class="author"><img src="images/avatar.jpg" alt="" /></a>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic04.jpg" alt="" /></a>
-											
-										</article>
-
-								Mini Post 
-										<article class="mini-post">
-											<header>
-												<h3><a href="single.html">Product Spotlight: Monster Energy</a></h3>
-												<time class="published" datetime="2015-10-19">October 19, 2015</time>
-												<a href="#" class="author"><img src="images/avatar.jpg" alt="" /></a>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic05.jpg" alt="" /></a>
-										</article>
-
-									 Mini Post 
-										<article class="mini-post">
-											<header>
-												<h3><a href="single.html">Product Spotlight: Red Bull</a></h3>
-												<time class="published" datetime="2015-10-18">October 18, 2015</time>
-												<a href="#" class="author"><img src="images/avatar.jpg" alt="" /></a>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic06.jpg" alt="" /></a>
-										</article>
-
-									Mini Post 
-										<article class="mini-post">
-											<header>
-												<h3><a href="single.html">Product Spotlight: RYSE Fuel</a></h3>
-												<time class="published" datetime="2015-10-17">October 17, 2015</time>
-												<a href="#" class="author"><img src="images/avatar.jpg" alt="" /></a>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic07.jpg" alt="" /></a>
-										</article>
-
-								</div>
-							</section> -->
-
-						<!-- Posts List -->
-							<section>
-								<ul class="posts">
-									<!--<li>
-										<article>
-											<header>
-												<h3><a href="single.html">Caffiene: Natural vs Synthetic</a></h3>
-												<time class="published" datetime="2015-10-20">August 8, 2025</time>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic08.jpg" alt="" /></a>
-										</article>
-									</li> 
-									<li>
-										<article>
-											<header>
-												<h3><a href="books.html#psy-money">Book: The Psychology of Money</a></h3>
-												<time class="published" datetime="2015-10-15">August 8, 2025</time>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic09.jpg" alt="" /></a>
-										</article>
-									</li> -->
-									<!--
-									<li>
-										<article>
-											<header>
-												<h3><a href="single.html">Euismod amet placerat vivamus porttitor</a></h3>
-												<time class="published" datetime="2015-10-10">October 10, 2015</time>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic10.jpg" alt="" /></a>
-										</article>
-									</li>
-									<li>
-										<article>
-											<header>
-												<h3><a href="single.html">Magna enim accumsan tortor cursus ultricies</a></h3>
-												<time class="published" datetime="2015-10-08">October 8, 2015</time>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic11.jpg" alt="" /></a>
-										</article>
-									</li>
-									<li>
-										<article>
-											<header>
-												<h3><a href="single.html">Congue ullam corper lorem ipsum dolor</a></h3>
-												<time class="published" datetime="2015-10-06">October 7, 2015</time>
-											</header>
-											<a href="single.html" class="image"><img src="images/pic12.jpg" alt="" /></a>
-										</article>
-									</li>
-								-->
-								</ul>
-							</section>
-
-						<!-- About -->
-							<section class="blurb">
-								<h2>If you need to talk:</h2>
-								<p>US or Canada Mental Health Support Line:<br>  Call or Text <b>9-8-8</b></p>
-								<ul class="actions">
-									<!-- <li><a href="#" class="button">Learn More</a></li> -->
-								</ul>
-							</section>
-
-						<!-- Footer -->
-							<section id="footer">
-								 <ul class="icons">
-									<!-- <li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>-->
-									<!--<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>-->
-									<li><a href="https://www.instagram.com/velosloth.ca" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-									<!--<li><a href="#" class="icon solid fa-rss"><span class="label">RSS</span></a></li>-->
-									<!--<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>-->
-								</ul> 
-								<p class="copyright">&copy; Untitled. Design: <a href="http://html5up.net">HTML5 UP</a>. Images: <a href="http://unsplash.com">Unsplash</a>.</p>
-							</section>
-
-					</section>
-
+<!-- ── RECENT ARTICLES ─────────────────────────────────────────── -->
+<section class="issues-section">
+	<div class="issues-inner">
+		<div class="issues-header">
+			<div>
+				<div class="section-label">Latest</div>
+				<h2 class="section-title" style="margin-bottom:0;">Recent articles</h2>
 			</div>
+			<a href="blog.html" class="view-all">All Articles →</a>
+		</div>
+		<div class="issues-grid">
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+			<!-- PLACEHOLDER ARTICLES: replace title, excerpt, tag, date and href with real posts, or delete these cards -->
+			<a href="#" class="issue-card">
+				<div class="issue-num">#1</div>
+				<div class="issue-body">
+					<div class="issue-meta">
+						<span class="issue-tag">Help Desk</span>
+						<span class="issue-date">[Date]</span>
+					</div>
+					<div class="issue-title">[PLACEHOLDER] First article title</div>
+					<div class="issue-excerpt">[PLACEHOLDER] A one or two sentence summary of the article goes here.</div>
+				</div>
+				<div class="issue-arrow">Read &rarr;</div>
+			</a>
 
-	</body>
+			<a href="#" class="issue-card">
+				<div class="issue-num">#2</div>
+				<div class="issue-body">
+					<div class="issue-meta">
+						<span class="issue-tag">Networking</span>
+						<span class="issue-date">[Date]</span>
+					</div>
+					<div class="issue-title">[PLACEHOLDER] Second article title</div>
+					<div class="issue-excerpt">[PLACEHOLDER] A one or two sentence summary of the article goes here.</div>
+				</div>
+				<div class="issue-arrow">Read &rarr;</div>
+			</a>
+
+			<a href="#" class="issue-card">
+				<div class="issue-num">#3</div>
+				<div class="issue-body">
+					<div class="issue-meta">
+						<span class="issue-tag">Intune</span>
+						<span class="issue-date">[Date]</span>
+					</div>
+					<div class="issue-title">[PLACEHOLDER] Third article title</div>
+					<div class="issue-excerpt">[PLACEHOLDER] A one or two sentence summary of the article goes here.</div>
+				</div>
+				<div class="issue-arrow">Read &rarr;</div>
+			</a>
+
+		</div>
+	</div>
+</section>
+
+<!-- ── CLOSING CTA ─────────────────────────────────────────────── -->
+<section class="final-cta">
+	<div class="final-cta-inner">
+		<div class="section-label">Start reading</div>
+		<h2 class="final-title">Learn it once.<br><em>Keep it handy.</em></h2>
+		<p class="final-body">
+			New articles will be added over time. Browse what's here, and check back as the library grows.
+		</p>
+		<div class="final-form">
+			<a class="hero-btn" href="blog.html">Browse Articles →</a>
+		</div>
+	</div>
+</section>
+
+<!-- ── FOOTER ──────────────────────────────────────────────────── -->
+<footer>
+	<div class="foot-inner">
+		<div class="foot-top">
+			<div class="foot-brand">
+				<div class="logo">IT<span>Blog</span></div>
+				<p class="foot-tag">A personal IT blog: help desk, Azure, Intune, Windows Server, virtualization and networking.</p>
+			</div>
+			<div class="foot-col">
+				<h4>Blog</h4>
+				<ul>
+					<li><a href="blog.html">All Articles</a></li>
+				</ul>
+			</div>
+			<div class="foot-col">
+				<h4>Site</h4>
+				<ul>
+					<li><a href="about.html">About</a></li>
+					<li><a href="contact.html">Contact</a></li>
+					<li><a href="privacy.html">Privacy Policy</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="foot-bottom">
+			<p class="foot-copy">&copy; 2026 IT Blog. All rights reserved.</p>
+			<div class="foot-links">
+				<a href="about.html">About</a>
+				<a href="contact.html">Contact</a>
+				<a href="privacy.html">Privacy</a>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<script>
+	// Animate cards on scroll
+	const observer = new IntersectionObserver((entries) => {
+		entries.forEach((e, i) => {
+			if (e.isIntersecting) {
+				e.target.style.animation = `fadeUp .6s ${i * 0.1}s ease both`;
+				observer.unobserve(e.target);
+			}
+		});
+	}, { threshold: 0.1 });
+	document.querySelectorAll('.pillar, .issue-card').forEach(el => observer.observe(el));
+</script>
+</body>
 </html>
